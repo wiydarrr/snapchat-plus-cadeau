@@ -310,9 +310,9 @@
       message.textContent = '';
       document.body.classList.add('revealed');
       heading.textContent = 'Surprise !';
-      notice.textContent = 'Appuie pour mettre en pause.';
+      notice.textContent = '';
       button.classList.add('is-playing');
-      button.setAttribute('aria-label', 'Mettre en pause');
+      button.setAttribute('aria-label', '');
       updateClock();
       try {
         await sound.play();
